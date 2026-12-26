@@ -1,5 +1,5 @@
 # Mickyfifi
-Turning coffee, curiosity, and countless lines of code into something meaningful.
+Imagine Your Best
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/522397766572310539) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@mickyfifi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mickyfifiply@gmail.com) 
