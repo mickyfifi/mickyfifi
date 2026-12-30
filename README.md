@@ -3,7 +3,9 @@ Imagine Your Best
 
 ## Satisfy Merge
 Satisfying Animation Merge Maker
+
 Try it Now!
+
 [Satisfy Merge](https://satisfy-merge.vercel.app/)
 
 ![Satisfy Merge](satisfy-merge-pic.png)
